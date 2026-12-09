@@ -1,4 +1,8 @@
 # Environment
+
+> [!IMPORTANT]
+> **This repository is retired and archived.** Azure AI Anomaly Detector retired on Octover 1, 2026, and these samples are no longer maintained or supported. The code is kept read-only for reference.
+
 Tested on
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-3100/)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3110/)
